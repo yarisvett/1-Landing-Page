@@ -1,0 +1,150 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff0f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #ffb6c1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+  width: 120px;
+}
+
+header .navigation {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+header .navigation li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header .navigation li a:hover {
+  color: #ff1493;
+}
+
+/* Contenido principal */
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  gap: 40px;
+}
+
+.content .text {
+  flex: 1;
+}
+
+.content .text h2 {
+  font-size: 2.5rem;
+  color: #ff1493;
+  margin-bottom: 20px;
+}
+
+.content .text p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #ff69b4;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff1493;
+}
+
+/* Imagen principal */
+.main-img .imagen-muestra {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.main-img .imagen-muestra img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 30px;
+  border: 4px solid #ff69b4;
+  box-shadow: 0 4px 24px rgba(255, 182, 193, 0.3);
+  object-fit: cover;
+}
+
+/* Footer */
+.footer {
+  background: #ffb6c1;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footer .sci {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+}
+
+.footer .sci li a {
+  font-size: 1.5rem;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.footer .sci li a:hover {
+  color: #ff1493;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .content .text h2 {
+    font-size: 2rem;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .main-img .imagen-muestra img {
+    max-width: 100%;
+    border-radius: 20px;
+  }
+}

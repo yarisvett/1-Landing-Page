@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+
+body {
+  background: repeating-linear-gradient(
+    135deg,
+    #FFD6EA,
+    #FFD6EA 40px,
+    #FFF 40px,
+    #FFF 80px
+  );
+}
+
+.main {
+  position: relative;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #FFD6EA 0%, #FFF 100%);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 100px;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    width: 80px;
+    height: 50px;
+    background: url('../img/hello-kitty-bow.png') no-repeat center/contain;
+    opacity: 0.8;
+    z-index: 1001;
+    pointer-events: none;
+  }
+
+  header {
+    min-width: 100%;
+    padding: 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: rgba(255, 214, 234, 0.8);
+    border-bottom: 2px solid #FF69B4;
+
+    .text {
+      width: 100%;
+      max-width: 600px;
+      h2 {
+        color: #E5004F;
+        font-size: 5em;
+        font-weight: 300;
+        line-height: 1.1em;
+        margin: 20px 0;
+        span {
+          font-weight: 700;
+          color: #FF69B4;
+        }
+      }
+      p {
+        color: #FF69B4;
+        font-weight: 400;
+        font-size: 1.1em;
+        line-height: 1.5em;
+        margin: 20px 0;
+      }
+      .btn {
+        position: relative;
+        display: inline-block;
+        padding: 20px 50px;
+        background: #FFF;
+        color: #E5004F;
+        font-size: 1.1em;
+        font-weight: 500;
+        border-radius: 40px;
+        text-decoration: none;
+        box-shadow: 0 2px 8px rgba(255, 182, 193, 0.2);
+        border: 2px solid #FF69B4;
+        transition: 0.25s;
+        &:hover {
+          letter-spacing: 2px;
+          background: #FFD6EA;
+        }
+      }
+    }
+    &-img {
+      position: relative;
+      .imgMuestra {
+        display: block;
+        img {
+          width: 100%;
+          max-width: 600px;
+          border-radius: 30px;
+          border: 4px solid #FF69B4;
+          box-shadow: 0 4px 24px rgba(255, 182, 193, 0.3);
+        }
+      }
+    }
+  }
+  .footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    padding: 30px 100px;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    .sci {
+      display: flex;
+      li {
+        list-style: none;
+
+        a {
+          color: #FF69B4;
+          font-size: 2em;
+          margin-right: 20px;
+          display: inline-block;
+          transition: 0.25s;
+          &:hover {
+            transform: translateY(-5px);
+            color: #E5004F;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 20px;
+    .content {
+      .text {
+        h2 { 
+          margin-top: 40px;
+        }
+      }
+    }
+  }
+
+  .footer {
+    flex-direction: row-reverse;
+    align-items: center;
+    .sci {
+      margin-top: 40px;
+      margin-right: -80px;
+    }
+  }
+}
